@@ -228,16 +228,20 @@ We're accepting contributions — if you run into an issue or have a fix, fork t
 
 **AutoPYara has been accepted at ACSAC 2026.** [Read the paper (PDF)](docs/paper/AutoPYara_ACSAC2026.pdf). If you use AutoPYara in academic work, please cite:
 
-> Mabon Ninan\*, Nhat Minh Nguyen\*, Soumyajyoti Dutta, Sidharth Anil, and Marcus Botacin.
-> **"AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering."** *Annual Computer Security Applications Conference (ACSAC)*, 2026.
-> \*Equal contribution. Texas A&M University — {ninanmm, nmnguy29, soumyajyoti1998, sid.anil, botacin}@tamu.edu
+> Mabon Ninan, Nhat Minh Nguyen, Soumyajyoti Dutta, Sidharth Anil, and Marcus Botacin.
+> "AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering." Annual Computer Security Applications Conference (ACSAC), 2026. arXiv:2611.08608.
+> Texas A&M University — {ninanmm, nmnguy29, soumyajyoti1998, sid.anil, botacin}@tamu.edu
 
 ```bibtex
-@inproceedings{autopyara2026,
-  title     = {AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering},
-  author    = {Ninan, Mabon and Nguyen, Nhat Minh and Dutta, Soumyajyoti and Anil, Sidharth and Botacin, Marcus},
-  booktitle = {Annual Computer Security Applications Conference (ACSAC)},
-  year      = {2026}
+@misc{ninan2026autopyaranextgenyararule,
+  title         = {AutoPYara: Next-Gen YARA Rule Generator for Malware Family Clustering},
+  author        = {Ninan, Mabon and Nguyen, Nhat Minh and Dutta, Soumyajyoti
+                   and Anil, Sidharth and Botacin, Marcus},
+  year          = {2026},
+  eprint        = {2611.08608},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2611.08608}
 }
 ```
 
